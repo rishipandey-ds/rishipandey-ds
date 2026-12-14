@@ -1,19 +1,33 @@
-# Hi, I'm Rishi Pandey! 👋
 
-### BS in Data Science Student at IIT Madras | Aspiring Data Scientist
+# Hi, I'm Rishi Pandey 👋
 
-- 🎓 **Current Status:** Foundation Level at IIT Madras (Mathematics, Statistics, Python).
-- 🎬 **Creative Skill:** Aspiring Video Editor (PC Editing).
-- 🎯 **Future Goal:** Targeting GATE and Research.
-- 💼 **Freelancing:** Mathematics Tutor & Video Editor..
--💞 I’m looking to collaborate with other amazing developers
+### IIT Madras BS Data Science Student
+
+I'm building my foundation in programming, mathematics,
+statistics, and data science.
+
+## 🎯 Current Learning Goals
+- Python Programming
+- Mathematics
+- Statistics
+- Data Science Fundamentals
+
+## 🛠️ Tools & Technologies
+- Python (Beginner)
+- Git & GitHub
+- Visual Studio Code
+
+## 📚 Education
+- BS in Data Science — IIT Madras
+
+## 🚀 My Goals
+- Build strong programming fundamentals
+- Create practical data analysis projects
+- Develop a professional Data Science portfolio
+
+## 📫 Connect With Me
+- GitHub: https://github.com/rishipandey-ds
+- LinkedIn: [www.linkedin.com/in/rishipandey-ds]
 
 ---
-
-### 🛠️ My Digital Lab
-- **Learning:** Python & Data Science Foundations
-- **Tools:** CapCut, GitHub, Google Docs
-- **Interests:** Data-driven storytelling & AI Research
-
-📫 **Connect with me:** www.linkedin.com/in/rishipandey-ds
-**Email:26f2000377@ds.study.iitm.ac.in
+*Learning consistently. Building step by step.*
